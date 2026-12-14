@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "betterfind": {
+      "type": "http",
+      "url": "https://app.betterfind.ai/mcp"
+    }
+  }
+}
