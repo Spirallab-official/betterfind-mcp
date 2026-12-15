@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" width="96" alt="betterfind AI logo"></p>
+<p align="center"><img src=".claude-plugin/icon.png" width="96" alt="betterfind AI logo"></p>
 
 # betterfind AI for your AI assistant
 

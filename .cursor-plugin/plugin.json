@@ -7,7 +7,7 @@
   "homepage": "https://betterfind.ai/connect/",
   "repository": "https://github.com/Spirallab-official/betterfind-mcp",
   "license": "MIT",
-  "logo": "assets/logo.png",
+  "logo": ".claude-plugin/icon.png",
   "keywords": ["ai-visibility", "seo", "marketing", "mcp"],
   "category": "marketing",
   "mcpServers": "./.mcp.json"
